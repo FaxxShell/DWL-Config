@@ -1,0 +1,13 @@
+[org/gtk/settings/file-chooser]
+window-position=(20, 20)
+window-size=(1052, 989)
+date-format='regular'
+location-mode='path-bar'
+show-hidden=true
+show-size-column=true
+show-type-column=true
+sidebar-width=167
+sort-column='name'
+sort-directories-first=false
+sort-order='ascending'
+type-format='category'
